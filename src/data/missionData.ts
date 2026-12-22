@@ -1,3 +1,16 @@
+import dioramaAcademyHeroImg from '../assets/images/diorama_academy_hero_1797952716039.jpg';
+import dioramaFinaleCelebrationImg from '../assets/images/diorama_finale_celebration_1797952719341.jpg';
+import dioramaStageDesignFigmaImg from '../assets/images/diorama_stage_design_figma_1797952719195.jpg';
+import dioramaStageHeroImg from '../assets/images/diorama_stage_hero_leonardo_1797952717035.jpg';
+import dioramaStagePresentationImg from '../assets/images/diorama_stage_presentation_1797952718576.jpg';
+import figmaCardExampleImg from '../assets/images/figma_card_example_1797953275407.jpg';
+import knittedKiberonCoinImg from '../assets/images/knitted_kiberon_coin_1797956183254.jpg';
+import photoroomAfterHeroImg from '../assets/images/photoroom_after_hero_1797953122522.jpg';
+import photoroomBeforeHeroImg from '../assets/images/photoroom_before_hero_1797953124423.jpg';
+import photoroomDioramaSeparationImg from '../assets/images/photoroom_diorama_separation_1797953124036.jpg';
+import resultExampleCharacterImg from '../assets/images/result_example_knitted_character_1797952912296.jpg';
+import stage4ExportCardImg from '../assets/images/stage4_export_card_1797953442558.jpg';
+
 export interface MissionStage {
   id: number;
   code: string;
@@ -19,22 +32,14 @@ export interface MissionStage {
   studioChecklist: string[];
 }
 
-export const HERO_BANNER_IMAGE =
-  '/src/assets/images/diorama_academy_hero_1797952716039.jpg';
-export const FINALE_GIFT_IMAGE =
-  '/src/assets/images/diorama_finale_celebration_1797952719341.jpg';
-export const RESULT_EXAMPLE_CHARACTER_IMAGE =
-  '/src/assets/images/result_example_knitted_character_1797952912296.jpg';
-export const PHOTOROOM_BEFORE_IMAGE =
-  '/src/assets/images/photoroom_before_hero_1797953124423.jpg';
-export const PHOTOROOM_AFTER_IMAGE =
-  '/src/assets/images/photoroom_after_hero_1797953122522.jpg';
-export const FIGMA_CARD_EXAMPLE_IMAGE =
-  '/src/assets/images/figma_card_example_1797953275407.jpg';
-export const STAGE4_EXPORT_CARD_IMAGE =
-  '/src/assets/images/stage4_export_card_1797953442558.jpg';
-export const KIBERON_COIN_IMAGE =
-  '/src/assets/images/knitted_kiberon_coin_1797956183254.jpg';
+export const HERO_BANNER_IMAGE = dioramaAcademyHeroImg;
+export const FINALE_GIFT_IMAGE = dioramaFinaleCelebrationImg;
+export const RESULT_EXAMPLE_CHARACTER_IMAGE = resultExampleCharacterImg;
+export const PHOTOROOM_BEFORE_IMAGE = photoroomBeforeHeroImg;
+export const PHOTOROOM_AFTER_IMAGE = photoroomAfterHeroImg;
+export const FIGMA_CARD_EXAMPLE_IMAGE = figmaCardExampleImg;
+export const STAGE4_EXPORT_CARD_IMAGE = stage4ExportCardImg;
+export const KIBERON_COIN_IMAGE = knittedKiberonCoinImg;
 
 export const MISSION_STAGES: MissionStage[] = [
   {
@@ -45,7 +50,7 @@ export const MISSION_STAGES: MissionStage[] = [
     tool: 'Google Flow · Nano Banana',
     headlineSummary:
       'Всё начинается с идеи! Сегодня ты создашь собственного новогоднего персонажа с помощью искусственного интеллекта.',
-    imageSrc: '/src/assets/images/diorama_stage_hero_leonardo_1797952717035.jpg',
+    imageSrc: dioramaStageHeroImg,
     imageAlt:
       'Миниатюрная 3D-диорама: вязаный лисёнок рядом со светящимся мини-ноутбуком и золотыми звёздами под вязаной ёлкой',
     checkboxLabel: 'Этап 01 выполнен: герой создан и сохранён',
@@ -87,7 +92,7 @@ export const MISSION_STAGES: MissionStage[] = [
     tool: 'PhotoRoom',
     headlineSummary:
       'Твой герой уже создан! Теперь нужно подготовить его к размещению на новогодней открытке. Для этого мы уберём лишний фон и сохраним персонажа отдельно.',
-    imageSrc: '/src/assets/images/photoroom_diorama_separation_1797953124036.jpg',
+    imageSrc: photoroomDioramaSeparationImg,
     imageAlt:
       'Миниатюрная 3D-диорама: вязаный лисёнок выходит из зимней рамки на светящийся подиум рядом с вязаным планшетом и волшебной палочкой',
     checkboxLabel: 'Этап 02 выполнен: фон удалён и PNG сохранён',
@@ -131,7 +136,7 @@ export const MISSION_STAGES: MissionStage[] = [
     tool: 'Figma',
     headlineSummary:
       'Теперь у тебя есть собственный персонаж с прозрачным фоном. Пора превратить его в настоящую новогоднюю открытку! Ты выступишь в роли дизайнера и соберёшь собственную композицию.',
-    imageSrc: '/src/assets/images/diorama_stage_design_figma_1797952719195.jpg',
+    imageSrc: dioramaStageDesignFigmaImg,
     imageAlt:
       'Миниатюрная 3D-диорама: два вязаных героя собирают композицию открытки с ёлочкой, оленём и мини-ноутбуком',
     checkboxLabel: 'Этап 03 выполнен: дизайн открытки создан в Figma',
@@ -176,7 +181,7 @@ export const MISSION_STAGES: MissionStage[] = [
     tool: 'Final presentation',
     headlineSummary:
       'Ты почти у цели! Твоя открытка готова. Осталось проверить детали, правильно сохранить результат и представить свою работу.',
-    imageSrc: '/src/assets/images/diorama_stage_presentation_1797952718576.jpg',
+    imageSrc: dioramaStagePresentationImg,
     imageAlt:
       'Миниатюрная 3D-диорама: вязаный полярный мишка представляет готовую новогоднюю открытку на мольберте среди подарков',
     checkboxLabel: 'Этап 04 выполнен: открытка сохранена и готова к показу',
