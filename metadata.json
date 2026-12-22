@@ -1,0 +1,6 @@
+{
+  "name": "DESIGN LAB — Мастерская новогоднего дизайна",
+  "description": "Интерактивная творческая миссия Академии цифровой магии для подростков 12–15 лет: от создания героя в Google Flow до финальной новогодней открытки.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
